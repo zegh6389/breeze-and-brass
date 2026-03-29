@@ -80,7 +80,7 @@ class _TunerScreenState extends State<TunerScreen> {
           IconButton(
             icon: const Icon(Icons.speed),
             tooltip: 'Concert A4: $_concertA4 Hz',
-            onTap: () => _showConcertDialog(),
+            onPressed: () => _showConcertDialog(),
           ),
         ],
       ),

@@ -1,7 +1,4 @@
 import 'dart:async';
-import 'package:flutter/foundation.dart';
-import 'package:noise_meter/noise_meter.dart';
-import 'package:audio_session/audio_session.dart';
 import 'tuner_service.dart';
 
 class RealtimePracticeService {

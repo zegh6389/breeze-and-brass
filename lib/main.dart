@@ -49,7 +49,7 @@ class BreezeBrassApp extends StatelessWidget {
           elevation: 0,
           centerTitle: true,
         ),
-        cardTheme: CardTheme(
+        cardTheme: CardThemeData(
           color: const Color(0xFF16213E),
           elevation: 4,
           shape: RoundedRectangleBorder(
